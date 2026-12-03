@@ -1,0 +1,9 @@
+[project]
+name = "fx-trade-lifecycle"
+version = "0.1.0"
+description = "FX forward trade lifecycle model with an automated control at every stage, from order capture to settlement"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
